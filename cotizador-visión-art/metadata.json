@@ -1,0 +1,6 @@
+
+{
+  "name": "Cotizador Visión Art",
+  "description": "Una aplicación avanzada de cotización para ópticas con cálculos automáticos de descuentos, subtotales y exportación a PDF, diseñada con una interfaz moderna tipo iOS.",
+  "requestFramePermissions": []
+}
